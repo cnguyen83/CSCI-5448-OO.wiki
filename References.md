@@ -1,3 +1,4 @@
 * Java documentation (Oracle)
 * Spring documentation
 * Course materials
+* https://patrickgrimard.io/2014/08/14/how-to-build-a-spring-boot-application-using-intellij-idea/
