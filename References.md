@@ -7,3 +7,4 @@
 * https://stackoverflow.com/questions/24980052/spring-security-get-user-object
 * https://spring.io/guides/gs/serving-web-content/#_see_also
 * https://stackoverflow.com/questions/4584410/redirect-in-spring-mvc
+* https://stackoverflow.com/questions/29515366/how-to-display-all-possible-enum-values-in-a-dropdown-list-using-spring-and-thym
