@@ -6,3 +6,4 @@
 * http://www.mkyong.com/spring-security/spring-security-hibernate-annotation-example/
 * https://stackoverflow.com/questions/24980052/spring-security-get-user-object
 * https://spring.io/guides/gs/serving-web-content/#_see_also
+* https://stackoverflow.com/questions/4584410/redirect-in-spring-mvc
