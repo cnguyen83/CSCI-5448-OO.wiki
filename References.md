@@ -5,3 +5,4 @@
 * https://stackoverflow.com/questions/2192242/what-is-lazy-loading-in-hibernate
 * http://www.mkyong.com/spring-security/spring-security-hibernate-annotation-example/
 * https://stackoverflow.com/questions/24980052/spring-security-get-user-object
+* https://spring.io/guides/gs/serving-web-content/#_see_also
