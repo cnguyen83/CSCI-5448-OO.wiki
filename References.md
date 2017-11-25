@@ -9,3 +9,4 @@
 * https://stackoverflow.com/questions/4584410/redirect-in-spring-mvc
 * https://stackoverflow.com/questions/29515366/how-to-display-all-possible-enum-values-in-a-dropdown-list-using-spring-and-thym
 * https://docs.spring.io/spring-security/site/docs/current/guides/html5/form-javaconfig.html
+* https://stackoverflow.com/questions/25808433/hidden-field-value-blank-thymeleaf
