@@ -1,6 +1,7 @@
 * Java documentation (Oracle)
 * Spring documentation
 * Course materials
+* Bootstrap documentation
 * https://patrickgrimard.io/2014/08/14/how-to-build-a-spring-boot-application-using-intellij-idea/
 * https://stackoverflow.com/questions/2192242/what-is-lazy-loading-in-hibernate
 * http://www.mkyong.com/spring-security/spring-security-hibernate-annotation-example/
