@@ -11,3 +11,4 @@
 * https://docs.spring.io/spring-security/site/docs/current/guides/html5/form-javaconfig.html
 * https://stackoverflow.com/questions/25808433/hidden-field-value-blank-thymeleaf
 * https://stackoverflow.com/questions/25708982/hibernate-saveorupdate-vs-update-vs-save-persist
+* https://stackoverflow.com/questions/41586841/thymeleaf-cssspringboot
