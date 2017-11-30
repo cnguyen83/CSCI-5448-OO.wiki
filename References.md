@@ -15,3 +15,4 @@
 * https://stackoverflow.com/questions/41586841/thymeleaf-cssspringboot
 * https://stackoverflow.com/questions/5175728/how-to-get-the-current-date-time-in-java
 * https://stackoverflow.com/questions/36500731/how-to-bind-an-object-list-with-thymeleaf
+* https://stackoverflow.com/questions/45291061/spring-boot-thymeleaf-getting-time-from-input
