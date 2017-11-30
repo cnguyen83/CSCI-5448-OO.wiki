@@ -14,3 +14,4 @@
 * https://stackoverflow.com/questions/25708982/hibernate-saveorupdate-vs-update-vs-save-persist
 * https://stackoverflow.com/questions/41586841/thymeleaf-cssspringboot
 * https://stackoverflow.com/questions/5175728/how-to-get-the-current-date-time-in-java
+* https://stackoverflow.com/questions/36500731/how-to-bind-an-object-list-with-thymeleaf
