@@ -17,3 +17,4 @@
 * https://stackoverflow.com/questions/36500731/how-to-bind-an-object-list-with-thymeleaf
 * https://stackoverflow.com/questions/45291061/spring-boot-thymeleaf-getting-time-from-input
 * https://stackoverflow.com/questions/31914656/how-to-reliably-accept-time-input-in-a-spring-form
+* https://stackoverflow.com/questions/39860643/formatting-date-in-thymeleaf
