@@ -2,6 +2,7 @@
 * Spring documentation
 * Course materials
 * Bootstrap documentation
+* Thymeleaf documentation
 * https://patrickgrimard.io/2014/08/14/how-to-build-a-spring-boot-application-using-intellij-idea/
 * https://stackoverflow.com/questions/2192242/what-is-lazy-loading-in-hibernate
 * http://www.mkyong.com/spring-security/spring-security-hibernate-annotation-example/
@@ -18,3 +19,4 @@
 * https://stackoverflow.com/questions/45291061/spring-boot-thymeleaf-getting-time-from-input
 * https://stackoverflow.com/questions/31914656/how-to-reliably-accept-time-input-in-a-spring-form
 * https://stackoverflow.com/questions/39860643/formatting-date-in-thymeleaf
+* https://stackoverflow.com/questions/22538900/boolean-condition-with-thymeleaf-and-spring
