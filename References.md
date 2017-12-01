@@ -16,3 +16,4 @@
 * https://stackoverflow.com/questions/5175728/how-to-get-the-current-date-time-in-java
 * https://stackoverflow.com/questions/36500731/how-to-bind-an-object-list-with-thymeleaf
 * https://stackoverflow.com/questions/45291061/spring-boot-thymeleaf-getting-time-from-input
+* https://stackoverflow.com/questions/31914656/how-to-reliably-accept-time-input-in-a-spring-form
