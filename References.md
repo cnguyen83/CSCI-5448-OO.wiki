@@ -20,3 +20,4 @@
 * https://stackoverflow.com/questions/31914656/how-to-reliably-accept-time-input-in-a-spring-form
 * https://stackoverflow.com/questions/39860643/formatting-date-in-thymeleaf
 * https://stackoverflow.com/questions/22538900/boolean-condition-with-thymeleaf-and-spring
+* https://stackoverflow.com/questions/2906582/how-to-create-an-html-button-that-acts-like-a-link
