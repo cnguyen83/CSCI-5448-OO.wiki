@@ -21,3 +21,4 @@
 * https://stackoverflow.com/questions/39860643/formatting-date-in-thymeleaf
 * https://stackoverflow.com/questions/22538900/boolean-condition-with-thymeleaf-and-spring
 * https://stackoverflow.com/questions/2906582/how-to-create-an-html-button-that-acts-like-a-link
+* https://stackoverflow.com/questions/32206849/spring-mvc-thymeleaf-thselected-not-working
